@@ -3,8 +3,8 @@
 ## Setup
 Full clone (for editing this repo):
 ```sh
-git clone https://github.com/rajshaurya2005/my-wf
-cd my-wf
+git clone https://github.com/rajshaurya2005/shaurya-flow
+cd shaurya-flow
 git worktree add .worktrees/<name> -b <type>/<name> main
 ```
 Never edit on `main`. Never edit `skills` directly (auto-synced from `main`).
