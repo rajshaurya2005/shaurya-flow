@@ -7,7 +7,7 @@ Only `main` and `skills` (auto-synced from `main`).
 Do **not** open public issues with exploit details.
 
 Report vulnerabilities privately via GitHub Security Advisories:
-https://github.com/rajshaurya2005/my-wf/security/advisories/new
+https://github.com/rajshaurya2005/shaurya-flow/security/advisories/new
 
 Include: affected file/skill, impact, reproduction steps.
 
