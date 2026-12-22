@@ -1,0 +1,23 @@
+name: Bug report
+description: Report a broken skill or workflow behavior
+labels: [bug]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill / file
+      placeholder: e.g. /merge or .agents/skills/fix/SKILL.md
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Expected vs actual
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
