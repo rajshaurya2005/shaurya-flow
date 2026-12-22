@@ -11,6 +11,6 @@ Follow `AGENTS.md`.
   - **Verifier**: run full test suite; verify `README.md`/`AGENTS.md` match code and prior features hold.
 - Delete merged `docs/<slug>/` (worktree + root repo) and any stray/misc files.
 - Push green result to `main` (ff-only local `main` via `git pull --ff-only`). If unsafe/failing, stop that PR and report.
-- Cleanup: `git worktree remove` merged worktrees + `.worktrees/merge`, `git branch -D` merged branches, `git worktree prune`.
+- Cleanup: `git worktree remove` merged worktrees + `.worktrees/merge`, `git branch -D` merged branches, `git push origin --delete` merged remote branches, `git worktree prune`.
 
 Out: order, conflicts, skipped/blocked, tests, cleaned worktrees.
