@@ -2,6 +2,27 @@
 
 Lean workflow skills in `.agents/skills/` (`/<name>`). All work runs in `.worktrees/`; `main` stays clean.
 
+## Install (skills only)
+Drop `.agents/skills/` into a project (no OSS docs, no `.git/`):
+```sh
+curl -sL https://github.com/rajshaurya2005/my-wf/archive/refs/heads/skills.tar.gz | tar -xz --strip-components=1
+```
+Clone skills only:
+```sh
+git clone -b skills --single-branch https://github.com/rajshaurya2005/my-wf
+```
+Sparse checkout from `main`:
+```sh
+git clone --depth 1 --filter=blob:none --no-checkout https://github.com/rajshaurya2005/my-wf && cd my-wf && git sparse-checkout set .agents/skills && git checkout
+```
+
+## Full repo (contributing)
+```sh
+git clone https://github.com/rajshaurya2005/my-wf
+```
+
+## Skills
+
 | Skill | Job | Next |
 | --- | --- | --- |
 | `/init` | Repo, remote, metadata, `.gitignore`, lean docs | `/clear` |
@@ -13,3 +34,6 @@ Lean workflow skills in `.agents/skills/` (`/<name>`). All work runs in `.worktr
 | `/fix` | Fix + test in worktree → PR → automerge → cleanup | `/clear` |
 
 Fast paths: `/spec` → `/clear` → `/build` | `/build <desc>` | `/fix <desc>`
+
+## OSS
+[Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [License (MIT)](LICENSE)
